@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+    </head>
+    <body>
+        <h1>Student Registration Form</h1>
+        <hr>
+        <form action="something" method="post">
+            <fieldset>
+                <legend>PERSONAL INFORMATION :</legend>
+            <label>Name</label>
+            &nbsp;&nbsp;<input type="text" required>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<label>DOB</label>
+            &nbsp;&nbsp;<input type="date">
+            <br><br><label>Gender :</label>
+            <br><input type="radio" name="q">
+            <label>Male</label>
+            <input type="radio" name="q">
+            <label>Female</label>
+            <input type="radio" name="q">
+            <label>others</label>
+            <br><br><label>Blood Group</label>
+            &nbsp;&nbsp;<input type="select dropdown">
+            <br><br><label>Nationality</label>
+            &nbsp;&nbsp;<input type="text">
+            <br><br>
+            </fieldset>
+
+            <fieldset>
+            <legend>CONTACT DETAILS :</legend>
+            <label>Mobile Number</label>
+            &nbsp;&nbsp;<input type="tel" required>
+            <br><br><label>Address</label>
+            <br><textarea rows="4" cols="40" required></textarea>
+            </fieldset>
+            <fieldset>
+                <legend>Academic Details</legend>
+                <label >Department</label>
+                <select required>
+                    <option value="">select department</option>
+                    <option value="IT">IT</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="MECH">MECH</option>
+                </select>
+                <br><br><label>Mode of Admission :</label>
+                <br><input type="radio" name="q" required>
+                <label >Management</label>
+                <input type="radio" name="q" required>
+                <label >Counselling</label>
+                <br><br><label for="marksheet">Upload 12th Marksheet</label>
+                <input type="file" name="marksheet" id="marksheet" accept=".pdf,image/*" required>
+            </fieldset>
+             <input type="checkbox" >
+            <label>I declare that the details provided are true.</label>
+            <br><br><input type="submit" value="Submit"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     <input type="Reset" value="Reset">
+        </form>
+       
+    </body>
+</html>
